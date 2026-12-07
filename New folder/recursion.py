@@ -34,9 +34,22 @@
 
 # factorial
 
-def fact(number):
-    if number == 1:
-        return 1
+# def fact(number):
+#     if number == 1:
+#         return 1
+#     else:
+#         return number * fact(number-1)
+# print(fact(5))
+
+# memoization(to reduce time of excuation)
+
+def memo(m,d):
+    if m in d:
+        return d[m]
     else:
-        return number * fact(number-1)
-print(fact(5))
+        d[m] = memo(m-1,d) + memo(m-2,d)
+        return d[m]
+
+d = {0:1,1:1}
+
+print(memo(48,d))
