@@ -11,10 +11,23 @@
 
 # multiplication
 
-def mul(a,b):
-    if b == 1:
-        return a
-    else:
-        return a + mul(a, b-1)
-print(mul(5,4))
+# def mul(a,b):
+#     if b == 1:
+#         return a
+#     else:
+#         return a + mul(a, b-1)
+# print(mul(5,4))
 
+# pallindrome
+
+def palin(text):
+    if len(text) <= 1:
+        print("pallindrome")
+    else:
+        if text[0] == text[-1]:
+            palin(text[1:-1])
+        else:
+            print("not a pallindrome")
+palin("madam")
+palin("rajendra")
+palin("Spaces")
