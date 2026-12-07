@@ -20,14 +20,23 @@
 
 # pallindrome
 
-def palin(text):
-    if len(text) <= 1:
-        print("pallindrome")
+# def palin(text):
+#     if len(text) <= 1:
+#         print("pallindrome")
+#     else:
+#         if text[0] == text[-1]:
+#             palin(text[1:-1])
+#         else:
+#             print("not a pallindrome")
+# palin("madam")
+# palin("rajendra")
+# palin("Spaces")
+
+# factorial
+
+def fact(number):
+    if number == 1:
+        return 1
     else:
-        if text[0] == text[-1]:
-            palin(text[1:-1])
-        else:
-            print("not a pallindrome")
-palin("madam")
-palin("rajendra")
-palin("Spaces")
+        return number * fact(number-1)
+print(fact(5))
